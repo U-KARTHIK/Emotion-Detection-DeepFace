@@ -1,0 +1,4 @@
+emoenv/
+__pycache__/
+*.pyc
+.env
